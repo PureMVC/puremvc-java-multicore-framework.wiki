@@ -7,7 +7,7 @@ PureMVC is a lightweight framework for creating applications based upon the clas
 * [Demo: Employee Admin Mobile](https://github.com/PureMVC/puremvc-java-demo-gwt-employeeadmin-mobile/wiki)
 
 ## Status
-Production - [Version 1.1](https://github.com/PureMVC/puremvc-java-multicore-framework/blob/master/version.txt)
+Production - [Version 1.0.8](https://github.com/PureMVC/puremvc-java-multicore-framework/blob/master/version.txt)
 
 ## Platforms / Technologies
 * [Java](http://en.wikipedia.org/wiki/Java_(programming_language\))
