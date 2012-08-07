@@ -2,8 +2,9 @@
 PureMVC is a lightweight framework for creating applications based upon the classic Model-View-Controller design meta-pattern. This is a Java port of the AS3 reference implementation of the MultiCore Version. It supports modular programming through the use of Multiton Core actors.
 
 * [API Docs](http://darkstar.puremvc.org/content_header.html?url=http://puremvc.org/pages/docs/Java/multicore&desc=PureMVC%20API%20Docs:%20PureMVC%20MultiCore%20for%20Java)
-* [Discussion](http://forums.puremvc.org/index.php?board=59.0)
-* [Demo: J2ME Login](https://github.com/PureMVC/puremvc-java-demo-j2me-login/wiki)
+* [Discussion](http://forums.puremvc.org/index.php?board=60.0)
+* [Demo: Employee Admin](https://github.com/PureMVC/puremvc-java-demo-gwt-employeeadmin/wiki)
+* [Demo: Employee Admin Mobile](https://github.com/PureMVC/puremvc-java-demo-gwt-employeeadmin-mobile/wiki)
 
 ## Status
 Production - [Version 1.1](https://github.com/PureMVC/puremvc-java-multicore-framework/blob/master/version.txt)
